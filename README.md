@@ -30,7 +30,7 @@
 | **Tidebound** | Java harbor puzzle game with SQLite saved progress and scores | [Code](https://github.com/mhussain-codes/day-19-tidebound) |
 | **Renewal Radar** | Track subscriptions, monthly costs, and upcoming renewals | [Demo](https://mhussain-codes.github.io/day-16-renewal-radar/) · [Code](https://github.com/mhussain-codes/day-16-renewal-radar) |
 | **Pocket Relay** | Reopen a saved chat across phone and laptop with a short link | [Live](https://pocket-relay-steel.vercel.app/) · [Code](https://github.com/mhussain-codes/day-13-pocket-relay) |
-| **SafePaste** | Mask common private details before sharing text | [Demo](https://mhussain-codes.github.io/day-12-private-redactor/) · [Code](https://github.com/mhussain-codes/day-12-private-redactor) |
+| **Orbit Orchard** | Java lunar gardening puzzle with rotating gravity and SQLite saves | [Code](https://github.com/mhussain-codes/day-20-orbit-orchard) |
 | **Invoice Simple** | Create invoices with live totals and PDF export | [Demo](https://mhussain-codes.github.io/day-03-invoice-maker/) · [Code](https://github.com/mhussain-codes/day-03-invoice-maker) |
 | **WordPress Page Audit** | Review on-page SEO and accessibility basics | [Demo](https://mhussain-codes.github.io/wordpress-page-audit/) · [Code](https://github.com/mhussain-codes/wordpress-page-audit) |
 | **Color Contrast Checker** | Check accessible contrast between two colors | [Demo](https://mhussain-codes.github.io/color-contrast-checker/) · [Code](https://github.com/mhussain-codes/color-contrast-checker) |
