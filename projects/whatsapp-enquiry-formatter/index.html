@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsApp Enquiry Formatter | Hussain Web Solutions</title>
+<style>
+body{font-family:Inter,Arial,sans-serif;background:#07111f;color:#fff;margin:0;padding:24px}
+.card{max-width:640px;margin:auto;background:#0d1b2e;border:1px solid #1e3a5f;border-radius:20px;padding:24px}
+label{display:block;margin:14px 0 6px;color:#bfe7ff}
+input,textarea{width:100%;box-sizing:border-box;padding:12px;border-radius:12px;border:1px solid #2b4c73;background:#081627;color:#fff}
+button{margin:16px 8px 0 0;padding:12px 18px;border:0;border-radius:999px;background:#00c2ff;color:#03111f;font-weight:700;cursor:pointer}
+pre{white-space:pre-wrap;background:#081627;border-radius:12px;padding:16px}
+</style>
+</head>
+<body>
+<main class="card">
+<h1>WhatsApp Enquiry Formatter</h1>
+<p>Turn a customer enquiry into a clean WhatsApp-ready message.</p>
+<label>Name</label><input id="name" placeholder="Customer name">
+<label>Product or service</label><input id="product" placeholder="What do they need?">
+<label>City</label><input id="city" placeholder="City">
+<label>Message</label><textarea id="message" rows="4" placeholder="Extra details"></textarea>
+<button id="copy">Copy message</button>
+<button id="open">Open in WhatsApp</button>
+<h2>Preview</h2><pre id="preview"></pre>
+</main>
+<script>
+const fields=['name','product','city','message'];
+function text(){
+ const v=id=>document.getElementById(id).value.trim();
+ return `New enquiry\n\nName: ${v('name')||'-'}\nProduct/Service: ${v('product')||'-'}\nCity: ${v('city')||'-'}\nMessage: ${v('message')||'-'}`;
+}
+function render(){document.getElementById('preview').textContent=text();}
+fields.forEach(id=>document.getElementById(id).addEventListener('input',render));render();
+document.getElementById('copy').onclick=()=>navigator.clipboard.writeText(text());
+document.getElementById('open').onclick=()=>window.open('https://wa.me/?text='+encodeURIComponent(text()),'_blank');
+</script>
+</body>
+</html>
