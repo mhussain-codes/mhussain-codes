@@ -30,6 +30,7 @@
 | **Tidebound** | Java harbor puzzle game with SQLite saved progress and scores | [Code](https://github.com/mhussain-codes/day-19-tidebound) |
 | **Renewal Radar** | Track subscriptions, monthly costs, and upcoming renewals | [Demo](https://mhussain-codes.github.io/day-16-renewal-radar/) · [Code](https://github.com/mhussain-codes/day-16-renewal-radar) |
 | **CopyPaste Chat** | Copy on your phone, paste on your laptop. No login, just a short link | [Live](https://copypastechat.vercel.app/) · [Code](https://github.com/mhussain-codes/day-13-pocket-relay) |
+| **WhatsApp Link Maker** | Create wa.me chat links with a pre-filled message, Pakistani number support | [Code](https://github.com/mhussain-codes/day-21-whatsapp-link-maker) |
 | **Orbit Orchard** | Java lunar gardening puzzle with rotating gravity and SQLite saves | [Code](https://github.com/mhussain-codes/day-20-orbit-orchard) |
 | **Invoice Simple** | Create invoices with live totals and PDF export | [Demo](https://mhussain-codes.github.io/day-03-invoice-maker/) · [Code](https://github.com/mhussain-codes/day-03-invoice-maker) |
 | **WordPress Page Audit** | Review on-page SEO and accessibility basics | [Demo](https://mhussain-codes.github.io/wordpress-page-audit/) · [Code](https://github.com/mhussain-codes/wordpress-page-audit) |
