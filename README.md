@@ -1,13 +1,13 @@
-<h1 align="center">Hussain Awan — Founder, Hussain Web Solutions</h1>
+<h1 align="center">Muhammad Hussain Masood — Founder, Hussain Web Solutions</h1>
 
-<p align="center"><b>WordPress &amp; Shopify Developer | WooCommerce, SaaS &amp; AI Automation</b></p>
+<p align="center"><b>M Hussain Masood · WordPress &amp; Shopify Developer | WooCommerce, SaaS &amp; AI Automation</b></p>
 
 <p align="center">I build WordPress, WooCommerce and Shopify stores and websites, plus SaaS-style web apps and AI automations for businesses that need a fast, clean, conversion-focused online presence. Based in Pakistan, working with clients remotely.</p>
 
 <p align="center">
   <a href="https://hussain-web-solutions.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Hussain Web Solutions portfolio" /></a>
-  <a href="https://www.linkedin.com/in/hussain-awan-b64314282/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Hussain Awan on LinkedIn" /></a>
-  <a href="https://github.com/mhussain-codes?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-171515?style=for-the-badge&logo=github&logoColor=white" alt="Browse Hussain Awan's GitHub projects" /></a>
+  <a href="https://www.linkedin.com/in/hussain-awan-b64314282/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Muhammad Hussain Masood on LinkedIn" /></a>
+  <a href="https://github.com/mhussain-codes?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-171515?style=for-the-badge&logo=github&logoColor=white" alt="Browse Muhammad Hussain Masood's GitHub projects" /></a>
 </p>
 
 ## Services
@@ -46,4 +46,4 @@ Need a WordPress/WooCommerce or Shopify store, a SaaS tool, or an AI automation?
 
 **Start here:** [Portfolio](https://hussain-web-solutions.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/hussain-awan-b64314282/)
 
-<p align="center"><i>Hussain Web Solutions — WordPress · Shopify · WooCommerce · SaaS · AI Automation</i></p>
+<p align="center"><i>Muhammad Hussain Masood · Hussain Web Solutions — WordPress · Shopify · WooCommerce · SaaS · AI Automation</i></p>
