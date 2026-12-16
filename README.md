@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://hussain-web-solutions.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Hussain Web Solutions portfolio" /></a>
-  <a href="https://www.linkedin.com/in/hussain-awan-b64314282/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Muhammad Hussain Masood on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/m-hussain-masood/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Muhammad Hussain Masood on LinkedIn" /></a>
   <a href="https://github.com/mhussain-codes?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-171515?style=for-the-badge&logo=github&logoColor=white" alt="Browse Muhammad Hussain Masood's GitHub projects" /></a>
 </p>
 
@@ -44,6 +44,6 @@ WordPress · WooCommerce · Shopify · Elementor · React · Next.js · Node.js 
 
 Need a WordPress/WooCommerce or Shopify store, a SaaS tool, or an AI automation?
 
-**Start here:** [Portfolio](https://hussain-web-solutions.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/hussain-awan-b64314282/)
+**Start here:** [Portfolio](https://hussain-web-solutions.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/m-hussain-masood/)
 
 <p align="center"><i>Muhammad Hussain Masood · Hussain Web Solutions — WordPress · Shopify · WooCommerce · SaaS · AI Automation</i></p>
