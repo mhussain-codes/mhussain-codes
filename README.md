@@ -47,3 +47,14 @@ Need a WordPress/WooCommerce or Shopify store, a SaaS tool, or an AI automation?
 **Start here:** [Portfolio](https://hussain-web-solutions.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/m-hussain-masood/)
 
 <p align="center"><i>Muhammad Hussain Masood · Hussain Web Solutions — WordPress · Shopify · WooCommerce · SaaS · AI Automation</i></p>
+
+
+## Featured SaaS project — School Management ERP
+
+**Live verified system — demo data (not a client deployment).**
+
+Full-stack SaaS built with **React, Node.js and PostgreSQL**: **17 modules**, **6 roles**, **multi-school** support, and **81 API checks** verifying the system end to end.
+
+Interested in a school / institute management system for your organisation? A low starter-price pilot is available for the first client — connect on [LinkedIn](https://www.linkedin.com/in/m-hussain-masood/) to discuss scope.
+<img width="1920" height="1350" alt="portfolio-2-security-modules" src="https://github.com/user-attachments/assets/95e94af6-c78c-43f0-b91c-ac7454680b4b" />
+<img width="1920" height="1350" alt="portfolio-1-whole-system" src="https://github.com/user-attachments/assets/274ec36b-3edc-49d8-8af1-5cec845f5101" />
