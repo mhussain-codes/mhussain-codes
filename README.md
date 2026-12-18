@@ -58,3 +58,6 @@ Full-stack SaaS built with **React, Node.js and PostgreSQL**: **17 modules**, **
 Interested in a school / institute management system for your organisation? A low starter-price pilot is available for the first client — connect on [LinkedIn](https://www.linkedin.com/in/m-hussain-masood/) to discuss scope.
 <img width="1920" height="1350" alt="portfolio-2-security-modules" src="https://github.com/user-attachments/assets/95e94af6-c78c-43f0-b91c-ac7454680b4b" />
 <img width="1920" height="1350" alt="portfolio-1-whole-system" src="https://github.com/user-attachments/assets/274ec36b-3edc-49d8-8af1-5cec845f5101" />
+
+**Live demo:** [School Management ERP SaaS](https://school-management-erp-henna.vercel.app) — live verified system, demo data.
+
