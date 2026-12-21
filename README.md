@@ -34,6 +34,10 @@ WordPress · WooCommerce · Shopify · Elementor · React · Next.js · Node.js 
 | **Renewal Radar** | Track subscriptions, monthly costs, and upcoming renewals | [Demo](https://mhussain-codes.github.io/day-16-renewal-radar/) · [Code](https://github.com/mhussain-codes/day-16-renewal-radar) |
 | **Invoice Simple** | Create invoices with live totals and PDF export | [Demo](https://mhussain-codes.github.io/day-03-invoice-maker/) · [Code](https://github.com/mhussain-codes/day-03-invoice-maker) |
 | **WhatsApp Link Maker** | Create wa.me chat links with a pre-filled message, Pakistani number support | [Code](https://github.com/mhussain-codes/day-21-whatsapp-link-maker) |
+| **FAQ Schema Generator** | Turn questions and answers into clean FAQPage JSON-LD | [Code](https://github.com/mhussain-codes/faq-schema-generator) |
+| **White Label Project Brief Generator** | Turn a client request into a clear developer brief for agencies | [Code](https://github.com/mhussain-codes/white-label-project-brief-generator) |
+| **WooCommerce Store Audit Checker** | Checklist for product pages, checkout, trust, speed and SEO | [Code](https://github.com/mhussain-codes/woocommerce-store-audit-checker) |
+| **Shopify Product SEO Checker** | Check product title, description, handle, image alt text and keywords | [Code](https://github.com/mhussain-codes/shopify-product-seo-checker) |
 | **Color Contrast Checker** | Check accessible contrast between two colors | [Demo](https://mhussain-codes.github.io/color-contrast-checker/) · [Code](https://github.com/mhussain-codes/color-contrast-checker) |
 | **Tidebound** | Java harbor puzzle game with SQLite saved progress and scores | [Code](https://github.com/mhussain-codes/day-19-tidebound) |
 | **Orbit Orchard** | Java lunar gardening puzzle with rotating gravity and SQLite saves | [Code](https://github.com/mhussain-codes/day-20-orbit-orchard) |
