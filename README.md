@@ -41,6 +41,7 @@ WordPress · WooCommerce · Shopify · Elementor · React · Next.js · Node.js 
 | **Color Contrast Checker** | Check accessible contrast between two colors | [Demo](https://mhussain-codes.github.io/color-contrast-checker/) · [Code](https://github.com/mhussain-codes/color-contrast-checker) |
 | **Tidebound** | Java harbor puzzle game with SQLite saved progress and scores | [Code](https://github.com/mhussain-codes/day-19-tidebound) |
 | **Orbit Orchard** | Java lunar gardening puzzle with rotating gravity and SQLite saves | [Code](https://github.com/mhussain-codes/day-20-orbit-orchard) |
+| **WordPress Launch Checklist Generator** | Pre-launch checks for content, SEO, speed, security and trust | [Code](https://github.com/mhussain-codes/wordpress-launch-checklist-generator) |
 
 > "Live" = deployed product/site · "Demo" = browser demo of the tool · "Code" = source repository.
 
