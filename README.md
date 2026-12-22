@@ -42,8 +42,8 @@ WordPress · WooCommerce · Shopify · Elementor · React · Next.js · Node.js 
 | **Tidebound** | Java harbor puzzle game with SQLite saved progress and scores | [Code](https://github.com/mhussain-codes/day-19-tidebound) |
 | **Orbit Orchard** | Java lunar gardening puzzle with rotating gravity and SQLite saves | [Code](https://github.com/mhussain-codes/day-20-orbit-orchard) |
 | **WordPress Launch Checklist Generator** | Pre-launch checks for content, SEO, speed, security and trust | [Code](https://github.com/mhussain-codes/wordpress-launch-checklist-generator) |
-
-| **Google Business Profile Checklist Generator** | Local SEO checklist for categories, services, photos, reviews and hours | [Code](https://github.com/mhussain-codes/google-business-profile-checklist-generator) |> "Live" = deployed product/site · "Demo" = browser demo of the tool · "Code" = source repository.
+| **Google Business Profile Checklist Generator** | Local SEO checklist for categories, services, photos, reviews and hours | [Code](https://github.com/mhussain-codes/google-business-profile-checklist-generator) 
+ > "Live" = deployed product/site · "Demo" = browser demo of the tool · "Code" = source repository.
 
 ## Work with me
 
