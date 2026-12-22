@@ -2,12 +2,12 @@
 
 <p align="center"><b>M Hussain Masood · WordPress &amp; Shopify Developer | WooCommerce, SaaS &amp; AI Automation</b></p>
 
-<p align="center">I build WordPress, WooCommerce and Shopify stores and websites, plus SaaS-style web apps and AI automations for businesses that need a fast, clean, conversion-focused online presence. Based in Pakistan, working with clients remotely.</p>
+<p align="center">I build WordPress, WooCommerce and Shopify stores and websites, plus SaaS-style web apps and AI automations for businesses that need a fast, clean, conversion-focused online presence. Based in Pakistan and available to work remotely with businesses and agencies in the United Kingdom, the UAE and Pakistan.</p>
 
 <p align="center">
   <a href="https://hussain-web-solutions.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Hussain Web Solutions portfolio" /></a>
   <a href="https://www.linkedin.com/in/m-hussain-masood/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Muhammad Hussain Masood on LinkedIn" /></a>
-  <a href="https://github.com/mhussain-codes?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-171515?style=for-the-badge&logo=github&logoColor=white" alt="Browse Muhammad Hussain Masood's GitHub projects" /></a>
+  <a href="https://www.fiverr.com/hussain5447"><img src="https://img.shields.io/badge/Fiverr-Hire_Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire Muhammad Hussain Masood on Fiverr" /></a>   <a href="https://github.com/mhussain-codes?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-171515?style=for-the-badge&logo=github&logoColor=white" alt="Browse Muhammad Hussain Masood's GitHub projects" /></a>
 </p>
 
 ## Services
