@@ -25,25 +25,25 @@ WordPress · WooCommerce · Shopify · Elementor · React · Next.js · Node.js 
 
 ## Selected projects
 
+Only selected, problem-solving work is shown here. Almost every project has a live demo you can open and try. New projects are added here only when they are truly outclass.
+
 | Project | Focus | Link |
 |---|---|---|
-| **Rainbow Factory** | Full-stack school marketplace: Next.js, PostgreSQL, checkout, delivery and seller admin | [Live](https://rainbowfactory.vercel.app/) · [Code](https://github.com/mhussain-codes/rainbow-factory) |
-| **WordPress Page Audit** | Review on-page SEO and accessibility basics | [Demo](https://mhussain-codes.github.io/wordpress-page-audit/) · [Code](https://github.com/mhussain-codes/wordpress-page-audit) |
+| **AT BRAND Store** | Live mens unstitched suits and inspired perfumes store, COD Easypaisa JazzCash ordering | [Live](https://atbrand.store/) |
+| **Hussain Web Solutions** | Agency portfolio, WordPress Shopify WooCommerce SaaS and AI automation services | [Live](https://hussain-web-solutions.vercel.app/) · [Code](https://github.com/mhussain-codes/hussain-web-solutions) |
+| **Rainbow Factory** | Full-stack school marketplace, checkout, delivery and seller admin | [Live](https://rainbowfactory.vercel.app/) · [Code](https://github.com/mhussain-codes/rainbow-factory) |
 | **CopyPaste Chat** | Copy on your phone, paste on your laptop. No login, just a short link | [Live](https://copypastechat.vercel.app/) · [Code](https://github.com/mhussain-codes/day-13-pocket-relay) |
-| **Fairshare** | Split shared expenses and get a clear settlement plan | [Demo](https://mhussain-codes.github.io/day-18-fairshare/) · [Code](https://github.com/mhussain-codes/day-18-fairshare) |
-| **Renewal Radar** | Track subscriptions, monthly costs, and upcoming renewals | [Demo](https://mhussain-codes.github.io/day-16-renewal-radar/) · [Code](https://github.com/mhussain-codes/day-16-renewal-radar) |
-| **Invoice Simple** | Create invoices with live totals and PDF export | [Demo](https://mhussain-codes.github.io/day-03-invoice-maker/) · [Code](https://github.com/mhussain-codes/day-03-invoice-maker) |
-| **WhatsApp Link Maker** | Create wa.me chat links with a pre-filled message, Pakistani number support | [Code](https://github.com/mhussain-codes/day-21-whatsapp-link-maker) |
-| **FAQ Schema Generator** | Turn questions and answers into clean FAQPage JSON-LD | [Code](https://github.com/mhussain-codes/faq-schema-generator) |
-| **White Label Project Brief Generator** | Turn a client request into a clear developer brief for agencies | [Code](https://github.com/mhussain-codes/white-label-project-brief-generator) |
-| **WooCommerce Store Audit Checker** | Checklist for product pages, checkout, trust, speed and SEO | [Code](https://github.com/mhussain-codes/woocommerce-store-audit-checker) |
-| **Shopify Product SEO Checker** | Check product title, description, handle, image alt text and keywords | [Code](https://github.com/mhussain-codes/shopify-product-seo-checker) |
-| **Color Contrast Checker** | Check accessible contrast between two colors | [Demo](https://mhussain-codes.github.io/color-contrast-checker/) · [Code](https://github.com/mhussain-codes/color-contrast-checker) |
-| **Tidebound** | Java harbor puzzle game with SQLite saved progress and scores | [Code](https://github.com/mhussain-codes/day-19-tidebound) |
-| **Orbit Orchard** | Java lunar gardening puzzle with rotating gravity and SQLite saves | [Code](https://github.com/mhussain-codes/day-20-orbit-orchard) |
-| **WordPress Launch Checklist Generator** | Pre-launch checks for content, SEO, speed, security and trust | [Code](https://github.com/mhussain-codes/wordpress-launch-checklist-generator) |
-| **Google Business Profile Checklist Generator** | Local SEO checklist for categories, services, photos, reviews and hours | [Code](https://github.com/mhussain-codes/google-business-profile-checklist-generator) 
- > "Live" = deployed product/site · "Demo" = browser demo of the tool · "Code" = source repository.
+| **School Management ERP** | SaaS ERP demo, 17 modules, 6 roles, multi-school, demo data | [Live demo](https://school-management-erp-henna.vercel.app) |
+| **WordPress Page Audit** | Review on-page SEO and accessibility basics in your browser | [Live demo](https://mhussain-codes.github.io/wordpress-page-audit/) · [Code](https://github.com/mhussain-codes/wordpress-page-audit) |
+| **FAQ Schema Generator** | Turn questions and answers into clean FAQPage JSON-LD | [Live demo](https://hws-tools-live.vercel.app/faq-schema-generator/) · [Code](https://github.com/mhussain-codes/faq-schema-generator) |
+| **WooCommerce Store Audit Checker** | Checklist for product pages, checkout, trust, speed and SEO | [Live demo](https://hws-tools-live.vercel.app/woocommerce-store-audit-checker/) · [Code](https://github.com/mhussain-codes/woocommerce-store-audit-checker) |
+| **Shopify Product SEO Checker** | Check product title, description, handle, image alt text and keywords | [Live demo](https://hws-tools-live.vercel.app/shopify-product-seo-checker/) · [Code](https://github.com/mhussain-codes/shopify-product-seo-checker) |
+| **WhatsApp Chat Link Generator** | Create wa.me chat links with ready message templates | [Live demo](https://hws-tools-live.vercel.app/whatsapp-chat-link-generator/) · [Code](https://github.com/mhussain-codes/whatsapp-chat-link-generator) |
+| **AI Chatbot Brief Generator** | Plan WhatsApp and website chatbot flows with human handover | [Live demo](https://hws-tools-live.vercel.app/ai-chatbot-brief-generator/) · [Code](https://github.com/mhussain-codes/ai-chatbot-brief-generator) |
+| **Google Business Profile Checklist** | Local SEO checklist for categories, services, photos, reviews and hours | [Live demo](https://hws-tools-live.vercel.app/google-business-profile-checklist-generator/) · [Code](https://github.com/mhussain-codes/google-business-profile-checklist-generator) |
+| **WordPress and WooCommerce Snippets** | Copy-paste fixes, including Pakistani mobile validation and COD protection | [Code](https://github.com/mhussain-codes/wordpress-elementor-snippets) |
+
+> "Live" = deployed product or site · "Live demo" = open and try it in your browser · "Code" = source repository.
 
 ## Work with me
 
