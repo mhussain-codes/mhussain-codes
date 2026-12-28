@@ -44,6 +44,8 @@ Only selected, problem-solving work is shown here. Almost every project has a li
 | **Google Business Profile Checklist** | Local SEO checklist for categories, services, photos, reviews and hours | [Live demo](https://hws-tools-live.vercel.app/google-business-profile-checklist-generator/) · [Code](https://github.com/mhussain-codes/google-business-profile-checklist-generator) |
 | **WordPress and WooCommerce Snippets** | Copy-paste fixes, including Pakistani mobile validation and COD protection | [Code](https://github.com/mhussain-codes/wordpress-elementor-snippets) |
 
+**More free tools:** [HWS Free Tools](https://hws-tools-live.vercel.app/) — 10 browser tools including the [AI Automation ROI Calculator](https://hws-tools-live.vercel.app/ai-automation-roi-calculator/), [Shopify vs WooCommerce Cost Calculator](https://hws-tools-live.vercel.app/shopify-vs-woocommerce-cost-calculator/), COD profit, schema, audit and WhatsApp tools. No signup.
+
 > "Live" = deployed product or site · "Live demo" = open and try it in your browser · "Code" = source repository.
 
 ## Work with me
