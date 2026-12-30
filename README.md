@@ -29,10 +29,10 @@ Five real-world solutions are shown here. To see everything else, open the [Repo
 
 | Project | Focus | Link |
 |---|---|---|
-| **GarbTogs Industry** | Premium custom apparel manufacturer website for GarbTogs Industry, Sialkot, with product categories, private label services, request a quote form and WhatsApp contact flow | [Live](https://garbtogsindustry.vercel.app) |
+| **COD Profit Calculator** | Free tool for Pakistani COD sellers: real profit per order after returns, delivery and ad cost, with break-even return rate | [Live demo](https://hws-tools-live.vercel.app/cod-profit-calculator/) |
 | **AT BRAND Store** | Live mens unstitched suits and inspired perfumes store, COD Easypaisa JazzCash ordering | [Live](https://atbrand.store/) |
 | **Hussain Web Solutions** | Agency portfolio, WordPress Shopify WooCommerce SaaS and AI automation services | [Live](https://hussain-web-solutions.vercel.app/) · [Code](https://github.com/mhussain-codes/hussain-web-solutions) |
-| **Rainbow Factory** | Full-stack school marketplace, checkout, delivery and seller admin | [Live](https://rainbowfactory.vercel.app/) · [Code](https://github.com/mhussain-codes/rainbow-factory) |
+| **Meta Ads Break-even ROAS Calculator** | Free tool for advertisers: break-even ROAS and CPA after product cost, shipping, fees and COD returns, so ads never run at a loss | [Live demo](https://hws-tools-live.vercel.app/meta-ads-break-even-roas-calculator/) |
 | **CopyPaste Chat** | Copy on your phone, paste on your laptop. No login, just a short link | [Live](https://copypastechat.vercel.app/) · [Code](https://github.com/mhussain-codes/day-13-pocket-relay) |
 
 
