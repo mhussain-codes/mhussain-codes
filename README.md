@@ -25,7 +25,7 @@ WordPress · WooCommerce · Shopify · Elementor · React · Next.js · Node.js 
 
 ## Selected projects
 
-Only selected, problem-solving work is shown here. Almost every project has a live demo you can open and try. New projects are added here only when they are truly outclass.
+Five real-world solutions are shown here. To see everything else, open the [Repositories](https://github.com/mhussain-codes?tab=repositories) tab.
 
 | Project | Focus | Link |
 |---|---|---|
@@ -34,18 +34,7 @@ Only selected, problem-solving work is shown here. Almost every project has a li
 | **Hussain Web Solutions** | Agency portfolio, WordPress Shopify WooCommerce SaaS and AI automation services | [Live](https://hussain-web-solutions.vercel.app/) · [Code](https://github.com/mhussain-codes/hussain-web-solutions) |
 | **Rainbow Factory** | Full-stack school marketplace, checkout, delivery and seller admin | [Live](https://rainbowfactory.vercel.app/) · [Code](https://github.com/mhussain-codes/rainbow-factory) |
 | **CopyPaste Chat** | Copy on your phone, paste on your laptop. No login, just a short link | [Live](https://copypastechat.vercel.app/) · [Code](https://github.com/mhussain-codes/day-13-pocket-relay) |
-| **School Management ERP** | SaaS ERP demo, 17 modules, 6 roles, multi-school, demo data | [Live demo](https://school-management-erp-henna.vercel.app) |
-| **COD Profit Calculator** | Real cash on delivery profit per order after refused parcels, return courier, packaging and ad cost | [Live demo](https://hws-tools-live.vercel.app/cod-profit-calculator/) |
-| **WordPress Page Audit** | Review on-page SEO and accessibility basics in your browser | [Live demo](https://mhussain-codes.github.io/wordpress-page-audit/) · [Code](https://github.com/mhussain-codes/wordpress-page-audit) |
-| **FAQ Schema Generator** | Turn questions and answers into clean FAQPage JSON-LD | [Live demo](https://hws-tools-live.vercel.app/faq-schema-generator/) · [Code](https://github.com/mhussain-codes/faq-schema-generator) |
-| **WooCommerce Store Audit Checker** | Checklist for product pages, checkout, trust, speed and SEO | [Live demo](https://hws-tools-live.vercel.app/woocommerce-store-audit-checker/) · [Code](https://github.com/mhussain-codes/woocommerce-store-audit-checker) |
-| **Shopify Product SEO Checker** | Check product title, description, handle, image alt text and keywords | [Live demo](https://hws-tools-live.vercel.app/shopify-product-seo-checker/) · [Code](https://github.com/mhussain-codes/shopify-product-seo-checker) |
-| **WhatsApp Chat Link Generator** | Create wa.me chat links with ready message templates | [Live demo](https://hws-tools-live.vercel.app/whatsapp-chat-link-generator/) · [Code](https://github.com/mhussain-codes/whatsapp-chat-link-generator) |
-| **AI Chatbot Brief Generator** | Plan WhatsApp and website chatbot flows with human handover | [Live demo](https://hws-tools-live.vercel.app/ai-chatbot-brief-generator/) · [Code](https://github.com/mhussain-codes/ai-chatbot-brief-generator) |
-| **Google Business Profile Checklist** | Local SEO checklist for categories, services, photos, reviews and hours | [Live demo](https://hws-tools-live.vercel.app/google-business-profile-checklist-generator/) · [Code](https://github.com/mhussain-codes/google-business-profile-checklist-generator) |
-| **WordPress and WooCommerce Snippets** | Copy-paste fixes, including Pakistani mobile validation and COD protection | [Code](https://github.com/mhussain-codes/wordpress-elementor-snippets) |
 
-**More free tools:** [HWS Free Tools](https://hws-tools-live.vercel.app/) — 11 browser tools including the [Meta Ads Break-even ROAS Calculator](https://hws-tools-live.vercel.app/meta-ads-break-even-roas-calculator/), [AI Automation ROI Calculator](https://hws-tools-live.vercel.app/ai-automation-roi-calculator/), [Shopify vs WooCommerce Cost Calculator](https://hws-tools-live.vercel.app/shopify-vs-woocommerce-cost-calculator/), COD profit, schema, audit and WhatsApp tools. No signup.
 
 > "Live" = deployed product or site · "Live demo" = open and try it in your browser · "Code" = source repository.
 
@@ -57,16 +46,4 @@ Need a WordPress/WooCommerce or Shopify store, a SaaS tool, or an AI automation?
 
 <p align="center"><i>Muhammad Hussain Masood · Hussain Web Solutions — WordPress · Shopify · WooCommerce · SaaS · AI Automation</i></p>
 
-
-## Featured SaaS project — School Management ERP
-
-**Live verified system — demo data (not a client deployment).**
-
-Full-stack SaaS built with **React, Node.js and PostgreSQL**: **17 modules**, **6 roles**, **multi-school** support, and **81 API checks** verifying the system end to end.
-
-Interested in a school / institute management system for your organisation? A low starter-price pilot is available for the first client — connect on [LinkedIn](https://www.linkedin.com/in/m-hussain-masood/) to discuss scope.
-<img width="1920" height="1350" alt="portfolio-2-security-modules" src="https://github.com/user-attachments/assets/95e94af6-c78c-43f0-b91c-ac7454680b4b" />
-<img width="1920" height="1350" alt="portfolio-1-whole-system" src="https://github.com/user-attachments/assets/274ec36b-3edc-49d8-8af1-5cec845f5101" />
-
-**Live demo:** [School Management ERP SaaS](https://school-management-erp-henna.vercel.app) — live verified system, demo data.
 
