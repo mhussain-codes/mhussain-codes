@@ -23,6 +23,10 @@
 
 WordPress · WooCommerce · Shopify · Elementor · React · Next.js · Node.js · PostgreSQL · Supabase · REST APIs · n8n · Responsive UI · Accessibility (WCAG basics) · SEO fundamentals
 
+## Credentials
+
+- **Introduction to Generative AI, Completion Badge** — Google Cloud, December 2026
+
 ## Selected projects
 
 Five real-world solutions are shown here. To see everything else, open the [Repositories](https://github.com/mhussain-codes?tab=repositories) tab.
